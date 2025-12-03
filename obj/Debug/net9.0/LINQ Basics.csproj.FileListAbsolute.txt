@@ -1,0 +1,14 @@
+/Applications/23049215 Bibesh Chaudhar/untitled folder/FYP PROPSAL/docs/LINQ Basics /bin/Debug/net9.0/LINQ Basics
+/Applications/23049215 Bibesh Chaudhar/untitled folder/FYP PROPSAL/docs/LINQ Basics /bin/Debug/net9.0/LINQ Basics.deps.json
+/Applications/23049215 Bibesh Chaudhar/untitled folder/FYP PROPSAL/docs/LINQ Basics /bin/Debug/net9.0/LINQ Basics.runtimeconfig.json
+/Applications/23049215 Bibesh Chaudhar/untitled folder/FYP PROPSAL/docs/LINQ Basics /bin/Debug/net9.0/LINQ Basics.dll
+/Applications/23049215 Bibesh Chaudhar/untitled folder/FYP PROPSAL/docs/LINQ Basics /bin/Debug/net9.0/LINQ Basics.pdb
+/Applications/23049215 Bibesh Chaudhar/untitled folder/FYP PROPSAL/docs/LINQ Basics /obj/Debug/net9.0/LINQ Basics.GeneratedMSBuildEditorConfig.editorconfig
+/Applications/23049215 Bibesh Chaudhar/untitled folder/FYP PROPSAL/docs/LINQ Basics /obj/Debug/net9.0/LINQ Basics.AssemblyInfoInputs.cache
+/Applications/23049215 Bibesh Chaudhar/untitled folder/FYP PROPSAL/docs/LINQ Basics /obj/Debug/net9.0/LINQ Basics.AssemblyInfo.cs
+/Applications/23049215 Bibesh Chaudhar/untitled folder/FYP PROPSAL/docs/LINQ Basics /obj/Debug/net9.0/LINQ Basics.csproj.CoreCompileInputs.cache
+/Applications/23049215 Bibesh Chaudhar/untitled folder/FYP PROPSAL/docs/LINQ Basics /obj/Debug/net9.0/LINQ Basics.dll
+/Applications/23049215 Bibesh Chaudhar/untitled folder/FYP PROPSAL/docs/LINQ Basics /obj/Debug/net9.0/refint/LINQ Basics.dll
+/Applications/23049215 Bibesh Chaudhar/untitled folder/FYP PROPSAL/docs/LINQ Basics /obj/Debug/net9.0/LINQ Basics.pdb
+/Applications/23049215 Bibesh Chaudhar/untitled folder/FYP PROPSAL/docs/LINQ Basics /obj/Debug/net9.0/LINQ Basics.genruntimeconfig.cache
+/Applications/23049215 Bibesh Chaudhar/untitled folder/FYP PROPSAL/docs/LINQ Basics /obj/Debug/net9.0/ref/LINQ Basics.dll
